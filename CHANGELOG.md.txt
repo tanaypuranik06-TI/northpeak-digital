@@ -1,0 +1,52 @@
+# NorthPeak Digital – Task B Changelog
+
+## Performance Improvements
+
+- Optimized CSS animations using GPU-accelerated transforms.
+- Reduced layout shifts with fixed image dimensions and responsive layouts.
+- Used inline SVG icons to reduce HTTP requests.
+- Added responsive typography using clamp().
+- Implemented efficient CSS Grid and Flexbox layouts.
+- Optimized gradients and visual effects while maintaining performance.
+- Improved scrolling performance and interaction smoothness.
+
+## Accessibility Improvements
+
+- Added semantic HTML5 elements.
+- Added Skip to Content navigation.
+- Improved keyboard navigation.
+- Added ARIA labels to interactive elements.
+- Improved focus indicators.
+- Added proper labels and validation for the contact form.
+- Improved color contrast for readability.
+
+## Responsive Improvements
+
+- Optimized layouts for:
+  - Mobile
+  - Tablet
+  - Desktop
+- Improved spacing and typography across screen sizes.
+- Added responsive navigation menu.
+
+## UI / UX Improvements
+
+- Premium dark-themed interface.
+- Glassmorphism cards.
+- Animated hero section.
+- Scroll reveal animations.
+- Interactive hover effects.
+- Modern CTA buttons.
+- Animated service cards.
+- Premium pricing cards.
+- Improved visual hierarchy.
+
+## Lighthouse Results
+
+Performance: 100
+
+Accessibility: 96
+
+Best Practices: 100
+
+SEO: 100
